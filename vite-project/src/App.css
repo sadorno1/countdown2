@@ -1,0 +1,28 @@
+body {
+  font-family: Georgia, serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.genre-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.genre-buttons button {
+  padding: 4px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.genre-buttons button:hover {
+  background: #f0f0f0;
+}
+
+li {
+  margin-bottom: 10px;
+}
